@@ -1,0 +1,6 @@
+{
+  "name": "@thibautrey/chatons-extension-vercel",
+  "version": "1.0.1",
+  "description": "Chatons extension to interact with Vercel: manage projects, deployments, domains, environment variables, and teams.",
+  "license": "MIT"
+}

@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vercel Extension</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: transparent;
+      color: #1a1a2e;
+      padding: 24px;
+      line-height: 1.6;
+    }
+
+    .dark body {
+      color: #e0e0e6;
+    }
+
+    .container {
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    h1 {
+      font-size: 24px;
+      margin-bottom: 16px;
+    }
+
+    h2 {
+      font-size: 18px;
+      margin: 24px 0 12px;
+    }
+
+    p {
+      font-size: 14px;
+      margin-bottom: 12px;
+      color: #666;
+    }
+
+    .dark p {
+      color: #999;
+    }
+
+    .info {
+      background: #f5f5f9;
+      border-left: 4px solid #0070f3;
+      padding: 16px;
+      border-radius: 6px;
+      margin: 16px 0;
+      font-size: 13px;
+    }
+
+    .dark .info {
+      background: #2a2a3e;
+      border-left-color: #3291ff;
+    }
+
+    .feature-list {
+      list-style: none;
+      margin: 16px 0;
+    }
+
+    .feature-list li {
+      padding: 8px 0;
+      font-size: 14px;
+    }
+
+    .feature-list li:before {
+      content: "\2713  ";
+      color: #0070f3;
+      font-weight: bold;
+      margin-right: 8px;
+    }
+
+    ol {
+      margin-left: 20px;
+      font-size: 14px;
+    }
+
+    ol li {
+      margin-bottom: 4px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Vercel Extension</h1>
+
+    <p>This extension lets you interact with your Vercel account directly from Chatons conversations.</p>
+
+    <div class="info">
+      <strong>Note:</strong> This extension is API-only. All interactions happen through LLM tools in the conversation. Ask the AI to list your projects, check deployments, manage domains, and more.
+    </div>
+
+    <h2>Features</h2>
+    <ul class="feature-list">
+      <li>List, create, update, and delete projects</li>
+      <li>View and manage deployments (list, cancel, promote)</li>
+      <li>Manage domains and DNS records</li>
+      <li>Create, update, and delete environment variables</li>
+      <li>List teams and get user profile</li>
+      <li>Check domain availability</li>
+      <li>Pause and unpause projects</li>
+    </ul>
+
+    <h2>Setup</h2>
+    <p>To use this extension, you need a Vercel access token:</p>
+    <ol>
+      <li>Go to <strong>vercel.com/account/tokens</strong></li>
+      <li>Create a new token with the scopes you need</li>
+      <li>When you first use a Vercel tool in a conversation, a setup sheet will appear to enter your token</li>
+      <li>Your token is stored locally and never shared</li>
+    </ol>
+
+    <h2>Team Scoping</h2>
+    <p>Most tools accept an optional <strong>teamId</strong> parameter. If you work with teams, use <strong>vercel_list_teams</strong> first to find your team ID, then pass it to other tools.</p>
+  </div>
+</body>
+</html>
